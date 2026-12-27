@@ -99,7 +99,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A CLI and version-pinned contracts for existing Rust crates that report which properties are proved with Rattle, model-checked, or unchecked.
 - [rattle-lens](https://github.com/Aschere1/rattle-lens) - A browser and command-line checker that explains contracts in plain English and flags ones weakened between versions, using text rules rather than AnTT.
 - [Couplet](https://github.com/notrabbits/rattle-couplet) - Checks whether two different results can both satisfy a function's contract for the same input, and shows a pair confirmed by AnTT when it finds one.
-- [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - A CLI that records a Python function, replays the same inputs on its Rattle port, and has Rattle prove the contracts you accept, with a gate that rejects cheats such as hard-coded answers.
+- [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - A CLI for porting small integer functions to Rattle, which replays recorded inputs against the port, has Rattle prove the contracts you accept, and rejects cheats such as hard-coded answers.
 
 ### Getting Started
 
